@@ -1,6 +1,5 @@
-# Atelier studio brief
-Audience: engineering hiring teams. Primary action: inspect the decisions behind a real project, then contact its builder.
-Concepts considered: a code museum (rejected: terminal chrome over substance); a cinematic biography (rejected: no original video or portrait required); an incident notebook (selected: reproducible work on first screen).
-Visual thesis: an editorial workstation where the opening graphic is a real four-way metric replay, not generic decorative AI imagery.
-Scene 1: identity + replay, original SVG and a stateful data/SQL matrix. Scene 2: proof, with a case study and contrasting project rows. Scene 3: timeline and contact.
-Mobile: strong type first then a full-width replay panel, all controls at least 44px tall. Reduced motion: instant state changes. No third-party assets, trackers, APIs, or web fonts.
+Atelier 2.0.0 replacement redesign – art direction
+A: Engineering Atlas (selected): warm paper, massive editorial display, full-page red quadrant map that represents four deterministic replay states. The artifact is inseparable from MetricTrace's data/SQL model.
+B: GPU darkroom: black photographic still life; rejects as misleading for a software-only body of work and too dependent on unrelated imagery.
+C: DevTools workstation: tabs and panes; rejects as repeats previous documentation density.
+Build vertical slice first: nav and hero; then replay and portfolio index. Main anchor Work; diagram points into replay; no scroll hijack. Mobile keeps the map as an overlapping, full-width scene after copy. Draw original vector in HTML; no licensed photos, no external font dependency. Intro animation once, 540ms, reduced motion disables it. Preserve public project references and replay values.
