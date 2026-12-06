@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: souradeep-engineering-portfolio
+    runtime: static
+    buildCommand: echo "Buildless static portfolio"
+    staticPublishPath: .
