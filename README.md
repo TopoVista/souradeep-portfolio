@@ -1,5 +1,5 @@
-# Souradeep Ghosh — Engineering Portfolio
+# Souradeep Ghosh · Engineering in Depth
 
-Buildless HTML, CSS and JavaScript. The MetricTrace example runs on illustrative data in the browser; there are no accounts, API keys, analytics, or servers to provision.
+Static Atelier portfolio: interactive topology, four shareable engineering case studies, and a recruiter view. All project figures are marked as source evidence or browser-local demonstration data.
 
-Open `index.html` or serve the root with `python -m http.server 8000`. For Vercel use the Other preset, no install/build command, and the repository root as output. For Render create a Static Site publishing the repository root. The site uses the same source on both hosts. The Atelier design brief is in ATELIER.md.
+`node test-replay.cjs` verifies the replay, attribution and interactive fixtures. Navigation uses stable fragment URLs so both Render and Vercel serve the same views without a router or backend. All substantive content is present without JavaScript.

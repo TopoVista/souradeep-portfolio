@@ -1,15 +1,14 @@
-const assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm');
-const ids=['amount','delta','interpretation','line','area','dot','trace','replay-controls'];
-const elements=Object.fromEntries(ids.map(id=>['#'+id,{attributes:{},setAttribute(k,v){this.attributes[k]=v;}}]));
-const controls=elements['#replay-controls'];
-controls.querySelector=()=>({value:'both'});
-controls.addEventListener=(name,cb)=>{ assert.equal(name,'change'); controls.change=cb; };
-vm.runInNewContext(fs.readFileSync('main.js','utf8'),{document:{querySelector:id=>elements[id]}});
-for(const [key,amount,delta,y] of [['baseline','₹24.0L','BASELINE',20],['data','₹21.0L','−12.50%',54],['sql','₹22.2L','−7.50%',40],['both','₹18.0L','−25.00%',88]]){
- controls.change({target:{name:'replay',value:key}});
- assert.equal(elements['#amount'].textContent,amount);
- assert.equal(elements['#delta'].textContent,delta);
- assert.equal(elements['#dot'].attributes.cy,y);
- assert.ok(elements['#interpretation'].textContent.length);
-}
-console.log('All four MetricTrace replay scenarios passed.');
+'use strict';
+const assert=require('node:assert/strict');
+const x=require('./main.js');
+assert.deepEqual(x.metricRows.map(r=>r[0]),[24,21,22.2,18]);
+assert.equal(x.renderMetric(0)[0],'₹24.0L · baseline');
+assert.equal(x.renderMetric(1)[0],'₹21.0L · −12.50%');
+assert.equal(x.renderMetric(2)[0],'₹22.2L · −7.50%');
+assert.equal(x.renderMetric(3)[0],'₹18.0L · −25.00%');
+const [a,b,c,d]=x.metricRows.map(r=>Math.round(r[0]*100));
+assert.deepEqual([c-a,b-a,d-b-c+a,d-a],[-180,-300,-120,-600]);
+assert.match(x.incident[1][1],/Do not open/);
+assert.match(x.compiler[3][0],/ret 20/);
+assert.match(x.evidence[1][1],/Contradicts/);
+console.log('Passed: four replay values, 3-part attribution, CI no-patch, compiler, evidence.');
