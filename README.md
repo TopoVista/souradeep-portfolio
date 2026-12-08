@@ -14,6 +14,8 @@ A responsive engineering portfolio showcasing applied AI, backend systems, devel
 | [TrustLens](https://github.com/TopoVista/trustlens) | Document intelligence, retrieval and claim-level evidence |
 | [Agentic AI design patterns](https://github.com/TopoVista/agentic-ai-design-patterns) | Workflow architecture, implementation examples and trade-offs |
 
+The [Agentic AI Design Patterns exhibit](https://souradeep-engineering-portfolio.onrender.com/#agentic-patterns) pairs diagrams rendered from the repository’s Mermaid source with practical notes on routing, reflection, and human approval.
+
 ## Competitive programming
 
 Profile screenshots supplied 8 December 2026:
