@@ -7,6 +7,7 @@
   const draw=()=>{wall.style.setProperty('--gx',dx+'px');wall.style.setProperty('--gy',dy+'px');frame=0};
   gallery.addEventListener('pointermove',e=>{if(reduced.matches)return;const b=gallery.getBoundingClientRect();dx=(e.clientX-b.left-b.width/2)/b.width*44;dy=(e.clientY-b.top-b.height/2)/b.height*28;if(!frame)frame=requestAnimationFrame(draw)});
   gallery.addEventListener('pointerleave',()=>{dx=dy=0;if(!frame)frame=requestAnimationFrame(draw)});
+  let scrollFrame=0;const updateScroll=()=>{scrollFrame=0;if(reduced.matches){wall.style.setProperty('--scroll-y','0px');return}const b=gallery.getBoundingClientRect();const amount=Math.max(-16,Math.min(16,(innerHeight/2-b.top-b.height/2)*.045));wall.style.setProperty('--scroll-y',amount+'px')};window.addEventListener('scroll',()=>{if(!scrollFrame)scrollFrame=requestAnimationFrame(updateScroll)},{passive:true});updateScroll();
  }
  const track=document.getElementById('reel-track'),slides=track?[...track.querySelectorAll('.reel-item')]:[];
  const prev=document.getElementById('reel-prev'),next=document.getElementById('reel-next'),indicator=document.getElementById('reel-indicator');
