@@ -13,3 +13,6 @@
 - Motion enhancements: scroll progress, masked reveals, ticker, pointer tilt, magnetic CTA, existing gallery parallax/reel/particles. No claim of exact animation parity with video. Reduced-motion handling is included.
 
 - Public coding evidence: official LeetCode, Codeforces and GitHub links; optional external LeetCode statistics and GitHub calendar renderings are not screenshots. Current counts and badges are not independently verified.
+
+- 8 December 2026: user-supplied LeetCode profile and badge-list images and Codeforces profile image support updated numerical snapshots. 1,002 solved = 307 Easy + 494 Medium + 201 Hard; 14 badges; 1,689 contest rating; Codeforces rating 1,267 and peak 1,295. The Codeforces solved count and competition claims remain résumé-reported. GitHub calendar is a third-party visualization, not a captured profile screenshot.
+- Agentic AI design patterns: supplied report describes ten patterns with diagrams, LangChain examples and trade-offs; public repository https://github.com/TopoVista/agentic-ai-design-patterns contains a wider collection. Examples are not claimed as production deployments.
