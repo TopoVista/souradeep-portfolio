@@ -1,90 +1,207 @@
-%PDF-1.3
-%“Œ‹ž ReportLab Generated PDF document (opensource)
+%PDF-1.4
 1 0 obj
-<<
-/F1 2 0 R /F2 3 0 R
->>
+<< /Type /Catalog /Pages 2 0 R >>
 endobj
 2 0 obj
-<<
-/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font
->>
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
 endobj
 3 0 obj
-<<
-/BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
->>
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R /Annots [7 0 R 8 0 R 9 0 R 10 0 R 11 0 R 12 0 R 13 0 R 14 0 R 15 0 R 16 0 R 17 0 R 18 0 R 19 0 R 20 0 R 21 0 R 22 0 R 23 0 R 24 0 R 25 0 R 26 0 R] >>
 endobj
 4 0 obj
-<<
-/A <<
-/S /URI /Type /Action /URI (https://github.com/TopoVista)
->> /Border [ 0 0 0 ] /Rect [ 48 732 350 745 ] /Subtype /Link /Type /Annot
->>
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
 endobj
 5 0 obj
-<<
-/A <<
-/S /URI /Type /Action /URI (https://www.linkedin.com/in/souradeepgh608/)
->> /Border [ 0 0 0 ] /Rect [ 48 714 350 727 ] /Subtype /Link /Type /Annot
->>
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
 endobj
 6 0 obj
-<<
-/Annots [ 4 0 R 5 0 R ] /Contents 10 0 R /MediaBox [ 0 0 595.28 841.89 ] /Parent 9 0 R /Resources <<
-/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
->> /Rotate 0 
-  /Trans <<
-
->> /Type /Page
->>
+<< /Length 10175 >>
+stream
+BT /F2 18 Tf 0.11 0.14 0.13 rg 1 0 0 1 228.20 811.00 Tm (SOURADEEP GHOSH) Tj ET
+BT /F1 10 Tf 0.11 0.14 0.13 rg 1 0 0 1 178.00 794.00 Tm (Software Engineering | Applied AI & Machine Learning) Tj ET
+BT /F1 8.2 Tf 0.11 0.14 0.13 rg 1 0 0 1 36.00 779.00 Tm (India) Tj ET
+BT /F1 8.2 Tf 0.11 0.14 0.13 rg 1 0 0 1 61.14 779.00 Tm (+91 9606596308) Tj ET
+BT /F1 8.2 Tf 0.07 0.28 0.52 rg 1 0 0 1 127.93 779.00 Tm (souradeepghosh608@gmail.com) Tj ET
+BT /F1 8.2 Tf 0.07 0.28 0.52 rg 1 0 0 1 249.09 779.00 Tm (LinkedIn) Tj ET
+BT /F1 8.2 Tf 0.07 0.28 0.52 rg 1 0 0 1 287.27 779.00 Tm (GitHub) Tj ET
+BT /F1 8.2 Tf 0.07 0.28 0.52 rg 1 0 0 1 319.05 779.00 Tm (Portfolio) Tj ET
+BT /F2 10.2 Tf 0.11 0.14 0.13 rg 1 0 0 1 36.00 761.00 Tm (Education) Tj ET
+0.54 0.59 0.55 RG 0.45 w 36 749.2 m 559 749.2 l S
+BT /F2 9.1 Tf 0.11 0.14 0.13 rg 1 0 0 1 36.00 743.20 Tm (KIIT University | B.Tech., Computer Science and Engineering | 2023\2262027) Tj ET
+BT /F1 8.65 Tf 0.11 0.14 0.13 rg 1 0 0 1 36.00 731.50 Tm (CGPA: 8.67/10 | Internship: Jan\226Jun 2027; full-time from Jun/Jul 2027) Tj ET
+BT /F2 10.2 Tf 0.11 0.14 0.13 rg 1 0 0 1 36.00 716.25 Tm (Experience) Tj ET
+0.54 0.59 0.55 RG 0.45 w 36 704.45 m 559 704.45 l S
+BT /F2 9.1 Tf 0.11 0.14 0.13 rg 1 0 0 1 36.00 698.45 Tm (Sovereign Cognitive Twin | Full-Stack & AI Engineering Intern | Aug\226Oct 2026) Tj ET
+BT /F2 8.65 Tf 0.11 0.14 0.13 rg 1 0 0 1 36.00 686.75 Tm (?) Tj ET
+BT /F1 8.65 Tf 0.11 0.14 0.13 rg 1 0 0 1 46.00 686.75 Tm (Co-developed Cogni Master Accountant with one teammate in 10\22612 days, connecting Next.js, FastAPI and AI services to deliver a) Tj ET
+BT /F1 8.65 Tf 0.11 0.14 0.13 rg 1 0 0 1 46.00 675.50 Tm (working accounting MVP.) Tj ET
+BT /F2 8.65 Tf 0.11 0.14 0.13 rg 1 0 0 1 36.00 664.25 Tm (?) Tj ET
+BT /F1 8.65 Tf 0.11 0.14 0.13 rg 1 0 0 1 46.00 664.25 Tm (Engineered PDF/URL ingestion and two-pass specialist analysis for structured business briefings; persisted analysis and) Tj ET
+BT /F1 8.65 Tf 0.11 0.14 0.13 rg 1 0 0 1 46.00 653.00 Tm (retrieval context using PostgreSQL and ChromaDB.) Tj ET
+BT /F2 8.65 Tf 0.11 0.14 0.13 rg 1 0 0 1 36.00 641.75 Tm (?) Tj ET
+BT /F1 8.65 Tf 0.11 0.14 0.13 rg 1 0 0 1 46.00 641.75 Tm (Developed multi-currency FX direction forecasting experiments in PyTorch with Temporal Fusion Transformers \(TFT\), feature) Tj ET
+BT /F1 8.65 Tf 0.11 0.14 0.13 rg 1 0 0 1 46.00 630.50 Tm (engineering, multiple forecast horizons and hyperparameter tuning.) Tj ET
+BT /F2 8.65 Tf 0.11 0.14 0.13 rg 1 0 0 1 36.00 619.25 Tm (?) Tj ET
+BT /F1 8.65 Tf 0.11 0.14 0.13 rg 1 0 0 1 46.00 619.25 Tm (Benchmarked TFT against logistic regression and XGBoost using chronological splits and causally aligned features; kept the final) Tj ET
+BT /F1 8.65 Tf 0.11 0.14 0.13 rg 1 0 0 1 46.00 608.00 Tm (test set sealed to limit look-ahead leakage.) Tj ET
+BT /F2 8.65 Tf 0.11 0.14 0.13 rg 1 0 0 1 36.00 596.75 Tm (?) Tj ET
+BT /F1 8.65 Tf 0.11 0.14 0.13 rg 1 0 0 1 46.00 596.75 Tm (Diagnosed single-direction prediction collapse across validation folds using balanced accuracy and Matthews correlation) Tj ET
+BT /F1 8.65 Tf 0.11 0.14 0.13 rg 1 0 0 1 46.00 585.50 Tm (coefficient \(MCC\) alongside accuracy.) Tj ET
+BT /F2 8.65 Tf 0.11 0.14 0.13 rg 1 0 0 1 36.00 574.25 Tm (?) Tj ET
+BT /F1 8.65 Tf 0.11 0.14 0.13 rg 1 0 0 1 46.00 574.25 Tm (Defined Qwen fine-tuning objectives for accounting intent routing and financial QA; evaluated VLMs for invoice OCR and worked) Tj ET
+BT /F1 8.65 Tf 0.11 0.14 0.13 rg 1 0 0 1 46.00 563.00 Tm (with accounting professionals on validation and bank reconciliation requirements.) Tj ET
+BT /F2 9.1 Tf 0.11 0.14 0.13 rg 1 0 0 1 36.00 551.75 Tm (Infocion Inc. | AI Engineering Intern | May\226Jul 2026) Tj ET
+BT /F2 8.65 Tf 0.11 0.14 0.13 rg 1 0 0 1 36.00 540.05 Tm (?) Tj ET
+BT /F1 8.65 Tf 0.11 0.14 0.13 rg 1 0 0 1 46.00 540.05 Tm (Engineered healthcare and document-intelligence services with FastAPI, LangGraph, LangChain, RAG, tool calling and structured) Tj ET
+BT /F1 8.65 Tf 0.11 0.14 0.13 rg 1 0 0 1 46.00 528.80 Tm (output validation; integrated OpenAI, Gemini and Groq APIs.) Tj ET
+BT /F2 8.65 Tf 0.11 0.14 0.13 rg 1 0 0 1 36.00 517.55 Tm (?) Tj ET
+BT /F1 8.65 Tf 0.11 0.14 0.13 rg 1 0 0 1 46.00 517.55 Tm (Investigated Qwen supervised fine-tuning \(SFT\) and QLoRA for personally identifiable information \(PII\) masking, alongside vector) Tj ET
+BT /F1 8.65 Tf 0.11 0.14 0.13 rg 1 0 0 1 46.00 506.30 Tm (retrieval and safety-aware response handling.) Tj ET
+BT /F2 10.2 Tf 0.11 0.14 0.13 rg 1 0 0 1 36.00 491.05 Tm (Selected Projects) Tj ET
+0.54 0.59 0.55 RG 0.45 w 36 479.24999999999994 m 559 479.24999999999994 l S
+BT /F2 9.1 Tf 0.11 0.14 0.13 rg 1 0 0 1 36.00 473.25 Tm (Base64-Ops \226 AI-Assisted CI Failure Investigation) Tj ET
+BT /F1 8.2 Tf 0.07 0.28 0.52 rg 1 0 0 1 46.00 461.55 Tm (GitHub) Tj ET
+BT /F1 8.2 Tf 0.07 0.28 0.52 rg 1 0 0 1 77.78 461.55 Tm (Live demo) Tj ET
+BT /F2 8.65 Tf 0.11 0.14 0.13 rg 1 0 0 1 36.00 450.55 Tm (?) Tj ET
+BT /F1 8.65 Tf 0.11 0.14 0.13 rg 1 0 0 1 46.00 450.55 Tm (Built a revision-aware CI debugging agent with typed GitHub Actions tools, redacted log retrieval, automatic reindexing, Redis) Tj ET
+BT /F1 8.65 Tf 0.11 0.14 0.13 rg 1 0 0 1 46.00 439.30 Tm (rate limiting and fail-closed execution policies.) Tj ET
+BT /F2 8.65 Tf 0.11 0.14 0.13 rg 1 0 0 1 36.00 428.05 Tm (?) Tj ET
+BT /F1 8.65 Tf 0.11 0.14 0.13 rg 1 0 0 1 46.00 428.05 Tm (Implemented isolated patch validation, approval-bound draft PRs and regression fixtures for evidence recall, citation precision) Tj ET
+BT /F1 8.65 Tf 0.11 0.14 0.13 rg 1 0 0 1 46.00 416.80 Tm (and tool permissions; captured token telemetry in execution traces.) Tj ET
+BT /F2 9.1 Tf 0.11 0.14 0.13 rg 1 0 0 1 36.00 405.55 Tm (MetricTrace \226 Reproducible Data Investigation Platform) Tj ET
+BT /F1 8.2 Tf 0.07 0.28 0.52 rg 1 0 0 1 46.00 393.85 Tm (GitHub) Tj ET
+BT /F1 8.2 Tf 0.07 0.28 0.52 rg 1 0 0 1 77.78 393.85 Tm (Live demo) Tj ET
+BT /F2 8.65 Tf 0.11 0.14 0.13 rg 1 0 0 1 36.00 382.85 Tm (?) Tj ET
+BT /F1 8.65 Tf 0.11 0.14 0.13 rg 1 0 0 1 46.00 382.85 Tm (Designed deterministic four-way replay using DuckDB, immutable Parquet snapshots and versioned SQL to separate source-data) Tj ET
+BT /F1 8.65 Tf 0.11 0.14 0.13 rg 1 0 0 1 46.00 371.60 Tm (changes from metric-definition changes.) Tj ET
+BT /F2 8.65 Tf 0.11 0.14 0.13 rg 1 0 0 1 36.00 360.35 Tm (?) Tj ET
+BT /F1 8.65 Tf 0.11 0.14 0.13 rg 1 0 0 1 46.00 360.35 Tm (Built asynchronous replay jobs, read-only SQL validation, SSE-streamed statistical analysis and page-cited PDF claim extraction,) Tj ET
+BT /F1 8.65 Tf 0.11 0.14 0.13 rg 1 0 0 1 46.00 349.10 Tm (separating model-generated claims from verified findings.) Tj ET
+BT /F2 9.1 Tf 0.11 0.14 0.13 rg 1 0 0 1 36.00 337.85 Tm (TrustLens \226 NLP Evidence Intelligence & Verification) Tj ET
+BT /F1 8.2 Tf 0.07 0.28 0.52 rg 1 0 0 1 46.00 326.15 Tm (GitHub) Tj ET
+BT /F1 8.2 Tf 0.07 0.28 0.52 rg 1 0 0 1 77.78 326.15 Tm (Live demo) Tj ET
+BT /F2 8.65 Tf 0.11 0.14 0.13 rg 1 0 0 1 36.00 315.15 Tm (?) Tj ET
+BT /F1 8.65 Tf 0.11 0.14 0.13 rg 1 0 0 1 46.00 315.15 Tm (Built an owner-scoped FastAPI/React RAG workspace with JWT authentication, semantic retrieval, PostgreSQL persistence, claim) Tj ET
+BT /F1 8.65 Tf 0.11 0.14 0.13 rg 1 0 0 1 46.00 303.90 Tm (extraction and evidence-linked natural language inference \(NLI\).) Tj ET
+BT /F2 8.65 Tf 0.11 0.14 0.13 rg 1 0 0 1 36.00 292.65 Tm (?) Tj ET
+BT /F1 8.65 Tf 0.11 0.14 0.13 rg 1 0 0 1 46.00 292.65 Tm (Added deterministic numeric and temporal checks, evidence-support scoring, provider fallbacks and streamed verification) Tj ET
+BT /F1 8.65 Tf 0.11 0.14 0.13 rg 1 0 0 1 46.00 281.40 Tm (stages.) Tj ET
+BT /F2 10.2 Tf 0.11 0.14 0.13 rg 1 0 0 1 36.00 266.15 Tm (Independent AI & Developer Tools \226 Agensi Marketplace) Tj ET
+0.54 0.59 0.55 RG 0.45 w 36 254.34999999999997 m 559 254.34999999999997 l S
+BT /F1 8.65 Tf 0.11 0.14 0.13 rg 1 0 0 1 36.00 248.35 Tm (Published 10 live, security-approved agent skills spanning forecasting, evidence verification, developer tooling and data quality.) Tj ET
+BT /F1 8.65 Tf 0.11 0.14 0.13 rg 1 0 0 1 36.00 237.10 Tm (Selected releases:) Tj ET
+BT /F1 8.2 Tf 0.07 0.28 0.52 rg 1 0 0 1 46.00 225.85 Tm (ChronoScope: Time Series Forecasting Specialist) Tj ET
+BT /F1 8.2 Tf 0.07 0.28 0.52 rg 1 0 0 1 233.99 225.85 Tm (AI Agent Memory Health Checker) Tj ET
+BT /F1 8.2 Tf 0.07 0.28 0.52 rg 1 0 0 1 46.00 214.85 Tm (Report Claim & Citation Verifier) Tj ET
+BT /F1 8.2 Tf 0.07 0.28 0.52 rg 1 0 0 1 171.10 214.85 Tm (Document Extraction QA Rules Checker) Tj ET
+BT /F1 8.2 Tf 0.07 0.28 0.52 rg 1 0 0 1 46.00 203.85 Tm (GitHub Actions Failure Debugger) Tj ET
+BT /F1 8.2 Tf 0.07 0.28 0.52 rg 1 0 0 1 173.39 203.85 Tm (SQL Join Auditor) Tj ET
+BT /F1 8.2 Tf 0.07 0.28 0.52 rg 1 0 0 1 46.00 192.85 Tm (CSV Snapshot Reconciler) Tj ET
+BT /F1 8.2 Tf 0.07 0.28 0.52 rg 1 0 0 1 145.27 192.85 Tm (KPI Change Debugger: Data vs. SQL) Tj ET
+BT /F2 10.2 Tf 0.11 0.14 0.13 rg 1 0 0 1 36.00 177.85 Tm (Technical Skills) Tj ET
+0.54 0.59 0.55 RG 0.45 w 36 166.04999999999995 m 559 166.04999999999995 l S
+BT /F1 8.65 Tf 0.11 0.14 0.13 rg 1 0 0 1 36.00 160.05 Tm (Languages: Python, C++, Java, TypeScript, JavaScript, SQL) Tj ET
+BT /F1 8.65 Tf 0.11 0.14 0.13 rg 1 0 0 1 36.00 148.80 Tm (Backend & data: FastAPI, REST APIs, Next.js, React, PostgreSQL, MongoDB, Redis, DuckDB, ChromaDB) Tj ET
+BT /F1 8.65 Tf 0.11 0.14 0.13 rg 1 0 0 1 36.00 137.55 Tm (AI & ML: PyTorch, TFT, XGBoost, Qwen, SFT, LoRA/QLoRA, VLMs, OCR, RAG, LangGraph, LangChain) Tj ET
+BT /F1 8.65 Tf 0.11 0.14 0.13 rg 1 0 0 1 36.00 126.30 Tm (Engineering: Git, Docker, GitHub Actions, CI/CD, regression testing, OOP, distributed systems) Tj ET
+BT /F2 10.2 Tf 0.11 0.14 0.13 rg 1 0 0 1 36.00 111.05 Tm (Competitive Programming & Achievements) Tj ET
+0.54 0.59 0.55 RG 0.45 w 36 99.24999999999996 m 559 99.24999999999996 l S
+BT /F1 8.65 Tf 0.07 0.28 0.52 rg 1 0 0 1 36.00 93.25 Tm (LeetCode: ~1700 rating, 900+ solved) Tj ET
+BT /F1 8.65 Tf 0.07 0.28 0.52 rg 1 0 0 1 186.12 93.25 Tm (Codeforces: Pupil, 400+ solved) Tj ET
+BT /F1 8.65 Tf 0.11 0.14 0.13 rg 1 0 0 1 36.00 81.25 Tm (Placed 15th in Coding Ninjas METRON Intercollege Competition; top 10% in Codeforces Div. 3 rounds.) Tj ET
+endstream
 endobj
 7 0 obj
-<<
-/PageMode /UseNone /Pages 9 0 R /Type /Catalog
->>
+<< /Type /Annot /Subtype /Link /Rect [127.93 777.00 241.09 789.20] /Border [0 0 0] /A << /S /URI /URI (mailto:souradeepghosh608@gmail.com) >> >>
 endobj
 8 0 obj
-<<
-/Author (Souradeep Ghosh) /CreationDate (D:20261207042317+05'00') /Creator (anonymous) /Keywords () /ModDate (D:20261207042317+05'00') /Producer (ReportLab PDF Library - \(opensource\)) 
-  /Subject (unspecified) /Title (Souradeep Ghosh \204 Engineering Resume) /Trapped /False
->>
+<< /Type /Annot /Subtype /Link /Rect [249.09 777.00 279.27 789.20] /Border [0 0 0] /A << /S /URI /URI (https://www.linkedin.com/in/souradeepgh608/) >> >>
 endobj
 9 0 obj
-<<
-/Count 1 /Kids [ 6 0 R ] /Type /Pages
->>
+<< /Type /Annot /Subtype /Link /Rect [287.27 777.00 311.05 789.20] /Border [0 0 0] /A << /S /URI /URI (https://github.com/TopoVista) >> >>
 endobj
 10 0 obj
-<<
-/Filter [ /ASCII85Decode /FlateDecode ] /Length 1101
->>
-stream
-Gat=)?$"aY&:Dg-\>N*V:pNV`[$!@NU/NDGXdG(%<u<u\W'Pq[5V&;FO7*+6SW@O6TgpmO#Eiu0Hb4JF9^!5fG?tAV'QA4565W"nK5``?6'4H2]^k4t9IK7U)LjmZNs0,'3+(%ICA9[<?-B[4%D8aKWIBKZD^^'aY&_,M[rpj'Z-LY_=c;bW/5o)=.265A<!cpi6^ed00eSPhYf`.0<g"=&H3_hC3^3W_HH>>13Xn*?H,t3HrmBQ:Ki6R'],u*"T,"rbGJ[H?]P,shaFnlTD5uHEoM7gL_Esf]-`+s8Sh,<nLo@ZcR#b#N*\Si]+Sff:gnr3d.QLAckBDmJ:Ha'C(.G31V+W,9GXNtR6BTcaSWoo)1B-4cO=H0j4'm(VN8TFpVg(=+S9W`i?W'fm[Ss\iO*aj1-fncX.!3Y5!:Z,mN`l5L0"WmCdk(juW!,],caIE?$E\p=i5a+s[=u;3W@+>R=Ae,"OMfEi+_SeU\+qNh=?!g&P2n<M#t<%%TjQ@&Rdje=kDP&/5cT!r]5h8-[.puQ=6r15^[L7,FIpN9d\"iB=c(:Qdh`HbkS+.I7#RA0PMfc1S^dOCn-YSj'rN/a#=#fCQ'Ys8@(8J@8RL%*;K*.q;SJbBIt$`kSn,sC8Ck#U]m3CLq;=`dhXhDkEo]5<Pn.Lf47?>/OVNZ_WLSI^!YBM1=`uG12QZkT6OQAg``1Y1YP4'o5MB%[>APR5:tX>>Iop%d\'o0IlZ'`L`j=&e@tp0QH_7B;\d0*Vk7NRi=[\Lg9``m66enconjn9;3T<pU3k_ApAq8ZieEC)Gg^L)84YDh3VY%lfo9HHt+gH`[h%+*SNVf,M+KJrDqK51Fm\ue=Zr!VchR=oH"Z!`O?3#8boE;MemL"&KS'J`u9[jGR[%4H>Wo5OtL:oOtRWio3%uX>CdRD64e25B43AMjEM,)Ne9."E67]1#GII3D@XXNI=_-\%hB\$seX?WhQ7='#L4$!>&B%_YHpV3f(@s7eTs.j>U:ho?J-=+C3"5id3VB=mtZllI=QTkqr.F#dID>N`rcX_+$Pqt98,O"`F8`P918H[UYA'5YdU%`\K$tf"9R(bk?=8r?214A$~>endstream
+<< /Type /Annot /Subtype /Link /Rect [319.05 777.00 353.57 789.20] /Border [0 0 0] /A << /S /URI /URI (https://souradeep-engineering-portfolio.onrender.com/) >> >>
+endobj
+11 0 obj
+<< /Type /Annot /Subtype /Link /Rect [46.00 459.55 69.78 471.75] /Border [0 0 0] /A << /S /URI /URI (https://github.com/TopoVista/Base64-Ops) >> >>
+endobj
+12 0 obj
+<< /Type /Annot /Subtype /Link /Rect [77.78 459.55 112.55 471.75] /Border [0 0 0] /A << /S /URI /URI (https://base64-ops.vercel.app/) >> >>
+endobj
+13 0 obj
+<< /Type /Annot /Subtype /Link /Rect [46.00 391.85 69.78 404.05] /Border [0 0 0] /A << /S /URI /URI (https://github.com/TopoVista/Ask-Database-Analyst-Agent) >> >>
+endobj
+14 0 obj
+<< /Type /Annot /Subtype /Link /Rect [77.78 391.85 112.55 404.05] /Border [0 0 0] /A << /S /URI /URI (https://autonomous-decision-intelligence-en.vercel.app/) >> >>
+endobj
+15 0 obj
+<< /Type /Annot /Subtype /Link /Rect [46.00 324.15 69.78 336.35] /Border [0 0 0] /A << /S /URI /URI (https://github.com/TopoVista/trustlens) >> >>
+endobj
+16 0 obj
+<< /Type /Annot /Subtype /Link /Rect [77.78 324.15 112.55 336.35] /Border [0 0 0] /A << /S /URI /URI (https://trustlens-alpha.vercel.app/) >> >>
+endobj
+17 0 obj
+<< /Type /Annot /Subtype /Link /Rect [46.00 223.85 225.99 236.05] /Border [0 0 0] /A << /S /URI /URI (https://agensi.io/skills/chronoscope-time-series-forecasting-specialist) >> >>
+endobj
+18 0 obj
+<< /Type /Annot /Subtype /Link /Rect [233.99 223.85 354.28 236.05] /Border [0 0 0] /A << /S /URI /URI (https://agensi.io/skills/ai-agent-memory-health-checker) >> >>
+endobj
+19 0 obj
+<< /Type /Annot /Subtype /Link /Rect [46.00 212.85 163.10 225.05] /Border [0 0 0] /A << /S /URI /URI (https://agensi.io/skills/report-claim-citation-verifier) >> >>
+endobj
+20 0 obj
+<< /Type /Annot /Subtype /Link /Rect [171.10 212.85 314.76 225.05] /Border [0 0 0] /A << /S /URI /URI (https://agensi.io/skills/document-extraction-qa-rules-checker) >> >>
+endobj
+21 0 obj
+<< /Type /Annot /Subtype /Link /Rect [46.00 201.85 165.39 214.05] /Border [0 0 0] /A << /S /URI /URI (https://agensi.io/skills/github-actions-failure-debugger) >> >>
+endobj
+22 0 obj
+<< /Type /Annot /Subtype /Link /Rect [173.39 201.85 234.24 214.05] /Border [0 0 0] /A << /S /URI /URI (https://agensi.io/skills/sql-join-auditor) >> >>
+endobj
+23 0 obj
+<< /Type /Annot /Subtype /Link /Rect [46.00 190.85 137.27 203.05] /Border [0 0 0] /A << /S /URI /URI (https://agensi.io/skills/csv-snapshot-reconciler) >> >>
+endobj
+24 0 obj
+<< /Type /Annot /Subtype /Link /Rect [145.27 190.85 271.55 203.05] /Border [0 0 0] /A << /S /URI /URI (https://agensi.io/skills/kpi-change-debugger-data-vs-sql) >> >>
+endobj
+25 0 obj
+<< /Type /Annot /Subtype /Link /Rect [36.00 91.25 178.12 103.90] /Border [0 0 0] /A << /S /URI /URI (https://leetcode.com/u/IHihugfgUY/) >> >>
+endobj
+26 0 obj
+<< /Type /Annot /Subtype /Link /Rect [186.12 91.25 305.06 103.90] /Border [0 0 0] /A << /S /URI /URI (https://codeforces.com/profile/ghshsour) >> >>
 endobj
 xref
-0 11
+0 27
 0000000000 65535 f 
-0000000061 00000 n 
-0000000102 00000 n 
-0000000209 00000 n 
-0000000321 00000 n 
-0000000480 00000 n 
-0000000654 00000 n 
-0000000878 00000 n 
-0000000946 00000 n 
-0000001244 00000 n 
-0000001303 00000 n 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000398 00000 n 
+0000000495 00000 n 
+0000000597 00000 n 
+0000010824 00000 n 
+0000010984 00000 n 
+0000011153 00000 n 
+0000011307 00000 n 
+0000011487 00000 n 
+0000011651 00000 n 
+0000011807 00000 n 
+0000011987 00000 n 
+0000012168 00000 n 
+0000012331 00000 n 
+0000012492 00000 n 
+0000012689 00000 n 
+0000012871 00000 n 
+0000013052 00000 n 
+0000013240 00000 n 
+0000013422 00000 n 
+0000013590 00000 n 
+0000013764 00000 n 
+0000013947 00000 n 
+0000014106 00000 n 
 trailer
-<<
-/ID 
-[<e5b05511f78678e1ea974054bc2a55fd><e5b05511f78678e1ea974054bc2a55fd>]
-% ReportLab generated PDF document -- digest (opensource)
-
-/Info 8 0 R
-/Root 7 0 R
-/Size 11
->>
+<< /Size 27 /Root 1 0 R >>
 startxref
-2496
+14271
 %%EOF
