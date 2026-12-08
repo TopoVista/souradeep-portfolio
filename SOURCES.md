@@ -1,7 +1,7 @@
 # Portfolio edition 06
 - Uploaded résumé dated December 2026: education, experience, project descriptions, skills, competitive programming. The downloadable PDF is re-typeset from that résumé's text and hyperlinks because the exact attachment binary is not accessible to the GitHub write connector. Its MetricTrace source link uses the accessible project repository (Ask-Database-Analyst-Agent) in place of the inaccessible MetricTrace path. No new experience claims were added.
 - Agensi creator record and live security status checked on 8 December 2026: 10 live, 10 approved. No claims about installs or sales.
-- Private internship diagrams are conceptual descriptions from résumé, not confidential company artifacts or actual screenshots.
+- Internship summaries emphasize transferable engineering skills; internal product names, client information and employer implementation diagrams are omitted.
 - Actual locally stored project assets:
   - metric-dashboard.png — https://github.com/TopoVista/Ask-Database-Analyst-Agent/blob/379a2851f33326bd35542d460ce5e08ba1398348/frontend/screenshots/09-pdf-upload-panel.png
   - metric-chart.png — https://github.com/TopoVista/Ask-Database-Analyst-Agent/blob/379a2851f33326bd35542d460ce5e08ba1398348/frontend/screenshots/03-landing-chart-preview.png
@@ -11,3 +11,5 @@
   - trustlens-art.png — https://github.com/TopoVista/trustlens/blob/c24764720b9403156fa4b67b5f02b19208a453e8/frontend/src/assets/trustlens-verification-hero.png
 - TrustLens hero is artwork, not a screenshot. No verified TrustLens UI capture exists in the inspected repository.
 - Motion enhancements: scroll progress, masked reveals, ticker, pointer tilt, magnetic CTA, existing gallery parallax/reel/particles. No claim of exact animation parity with video. Reduced-motion handling is included.
+
+- Public coding evidence: official LeetCode, Codeforces and GitHub links; optional external LeetCode statistics and GitHub calendar renderings are not screenshots. Current counts and badges are not independently verified.

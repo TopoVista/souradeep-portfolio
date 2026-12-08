@@ -12,3 +12,6 @@
 
 @media(max-width:760px){.mast .wordmark{width:100%;justify-content:center}.mast nav{width:100%;justify-content:center;gap:8px;flex-wrap:wrap}.mast nav a{padding:5px 0;min-height:34px}.mast nav .nav-hire{padding:5px 8px!important}.studio h1{overflow-wrap:normal}html{scroll-padding-top:120px}}
 @media(prefers-reduced-motion:no-preference){.motion-ready [data-reveal]:focus-within{opacity:1;transform:none;clip-path:none}}
+
+/* Public engineering evidence */
+.profile-evidence{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;margin:2rem 0}.profile-evidence article{min-width:0;border:1px solid currentColor;border-color:rgba(128,128,128,.35);padding:clamp(1rem,3vw,2rem);border-radius:4px}.profile-evidence h3{font-size:clamp(1.5rem,3vw,2.5rem);margin:.55rem 0}.profile-card-kicker{font-size:.68rem;letter-spacing:.12em;font-weight:600}.profile-evidence p{line-height:1.6;margin:.75rem 0 1rem}.profile-evidence img{display:block;max-width:100%;height:auto;margin:1rem 0}.profile-evidence img[hidden]{display:none}.profile-github{grid-column:1/-1}.profile-links{display:flex;gap:1.5rem;flex-wrap:wrap}@media(max-width:700px){.profile-evidence{grid-template-columns:1fr}.profile-github{grid-column:auto}}
