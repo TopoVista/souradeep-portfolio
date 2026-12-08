@@ -16,3 +16,5 @@
 
 - 8 December 2026: user-supplied LeetCode profile and badge-list images and Codeforces profile image support updated numerical snapshots. 1,002 solved = 307 Easy + 494 Medium + 201 Hard; 14 badges; 1,689 contest rating; Codeforces rating 1,267 and peak 1,295. The Codeforces solved count and competition claims remain résumé-reported. GitHub calendar is a third-party visualization, not a captured profile screenshot.
 - Agentic AI design patterns: supplied report describes ten patterns with diagrams, LangChain examples and trade-offs; public repository https://github.com/TopoVista/agentic-ai-design-patterns contains a wider collection. Examples are not claimed as production deployments.
+
+- MetricTrace walkthrough summaries are based on supplied 41-second replay demo, real-app investigation walkthrough and live Neon walkthrough recordings, which identify their data as synthetic. Captured frames can be displayed when the corresponding local assets are present; no production customer results are claimed.
