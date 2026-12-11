@@ -1,0 +1,35 @@
+/* Product evidence galleries; the surrounding Edition 06 cards remain unchanged. */
+.usage-gallery{min-width:0;overflow:hidden;border:1px solid var(--border,#a7aea2);background:#1f2926;color:#f0f3e8}
+.usage-gallery-head,.usage-gallery-tools{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:8px 10px}
+.usage-gallery-head{font:600 .62rem/1.35 var(--mono,monospace);letter-spacing:.06em;text-transform:uppercase;color:#edf1dc;min-height:2.35rem}
+.usage-gallery-head span:last-child{text-align:right;color:#c9d2c7}
+.usage-gallery-track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;overscroll-behavior-inline:contain;scrollbar-width:thin;scrollbar-color:#839389 #25312d;direction:ltr}
+.usage-gallery-slide{margin:0;flex:0 0 100%;min-width:0;scroll-snap-align:start}
+.usage-gallery-slide a{display:block;position:relative;aspect-ratio:3 / 2;background:#e8ebe6}
+.usage-gallery-slide a:focus-visible{outline:3px solid #849547;outline-offset:-5px}
+.usage-gallery-slide img{display:block;width:100%;height:100%;object-fit:contain;object-position:center}
+.usage-gallery-slide figcaption{display:grid;align-content:start;gap:4px;padding:9px 11px 7px;min-height:4.3em;color:#e2e9db;font-size:.76rem;line-height:1.35}
+.usage-gallery-slide figcaption strong{font-size:.77rem;font-weight:650;color:#fbfdef}
+.usage-gallery-tools{display:grid;grid-template-columns:auto 1fr auto auto;justify-items:end;border-top:1px solid #56645c}
+.usage-gallery-tools[hidden]{display:none}
+.usage-gallery-tools button{display:inline-flex;min-width:34px;min-height:34px;align-items:center;justify-content:center;padding:5px 8px;border:1px solid #738278;background:transparent;color:#f4f7ed;font:650 .68rem/1.15 var(--mono,monospace);cursor:pointer}
+.usage-gallery-tools button:hover,.usage-gallery-tools button:focus-visible{border-color:#dce936;color:#dce936;outline-offset:2px}
+.usage-gallery-tools button[hidden]{display:none}
+.usage-gallery-position{justify-self:start;color:#dce936;font:650 .67rem var(--mono,monospace);white-space:nowrap}
+.usage-video{margin-top:8px;background:#e2e9df;border:1px solid #acb9ac;color:#25362f}
+.usage-video summary{padding:10px 11px;font:650 .73rem/1.4 var(--mono,monospace);cursor:pointer}
+.usage-video summary:hover,.usage-video summary:focus-visible{color:#435521;outline-offset:3px}
+.usage-video video{display:block;width:100%;aspect-ratio:3 / 2;background:#17231f}
+.usage-video p{margin:0;padding:8px 11px;font-size:.75rem;line-height:1.4;color:#394c3c}
+.case-usage-note{margin:13px 0;font-size:.86rem}
+.case-usage-note a{font-weight:650;text-underline-offset:3px}
+.manifesto-portrait{display:grid;gap:7px;width:min(124px,100%);margin:0 0 9px}
+.manifesto-portrait a{display:block;aspect-ratio:1;outline-offset:4px}
+.manifesto-portrait img{display:block;width:100%;height:auto;border:1px solid #899487;border-radius:2px;background:#e2e5dc}
+.manifesto-portrait figcaption{font:650 .61rem/1.3 var(--mono,monospace);text-transform:uppercase;letter-spacing:.06em}
+.market-captures{margin:25px 0 42px}
+.market-captures .usage-gallery{max-width:640px}
+.market-captures h3{font-size:clamp(1.25rem,3vw,2rem);margin:0 0 6px}
+.market-captures>p{margin:0 0 12px;color:#d4dfd2;font-size:.86rem}
+@media(max-width:920px){.manifesto-portrait{width:90px;flex:0 0 90px;margin:0 5px 0 0}}
+@media(max-width:540px){.usage-gallery-head,.usage-gallery-tools{padding-inline:8px}.usage-gallery-tools button{min-height:40px;min-width:39px}.usage-gallery-slide figcaption{min-height:4.8em}}

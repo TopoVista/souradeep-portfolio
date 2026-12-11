@@ -22,3 +22,14 @@
 - 11 December 2026 product UI captures (no private user data):
   - agent-trace-inspector-usage.webp — https://agent-trace-inspector.vercel.app/; opened the bundled two-agent cached rerun and captured its run-detail timeline. This is a public benchmark trace, not a new production run.
   - hypothesis-evaluator-usage.webp — https://hypothesis-evaluator.vercel.app/; captured the shipped results interface with the bundled example scorecard, not a live model-backed result.
+
+## Fresh portfolio captures · 11 December 2026
+
+- MetricTrace — https://github.com/TopoVista/Ask-Database-Analyst-Agent/tree/379a285. Local run of the real app with the bundled synthetic Monday revenue fixture. Three fresh screenshots and a silent interaction recording.
+- Base64-Ops — https://base64-ops.vercel.app/demo. Public Safe Repair Playground; deterministic sample data. No GitHub access or changes. Three fresh screenshots and a silent interaction recording.
+- NanoPass — https://nano-pass-compiler.vercel.app/lab. Live public app · bundled NanoPass C example compiled and run by the deployed interpreter-only service Three fresh screenshots and a silent interaction recording.
+- TrustLens — https://trustlens-alpha.vercel.app/. Local application with synthetic launch documents; built-in fallback verification without an external model. Three fresh screenshots and a silent interaction recording.
+- Hypothesis Evaluator — https://hypothesis-evaluator.vercel.app. Public app · live rooftop-solar analysis · no papers retrieved Three fresh screenshots and a silent interaction recording.
+- Agent Trace Inspector — https://agent-trace-inspector.vercel.app. Public app · bundled benchmark traces Three fresh screenshots and a silent interaction recording.
+- Agensi — https://www.agensi.io/creators/souradeep-ghosh. Public Agensi marketplace Three fresh screenshots.
+- Profile photo: https://github.com/TopoVista; locally stored copy of the public GitHub avatar.
