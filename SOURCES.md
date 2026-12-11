@@ -18,3 +18,7 @@
 - Agentic AI design patterns: supplied report describes ten patterns with diagrams, LangChain examples and trade-offs; public repository https://github.com/TopoVista/agentic-ai-design-patterns contains a wider collection. Examples are not claimed as production deployments.
 
 - MetricTrace walkthrough summaries are based on supplied 41-second replay demo, real-app investigation walkthrough and live Neon walkthrough recordings, which identify their data as synthetic. Captured frames can be displayed when the corresponding local assets are present; no production customer results are claimed.
+
+- 11 December 2026 product UI captures (no private user data):
+  - agent-trace-inspector-usage.webp — https://agent-trace-inspector.vercel.app/; opened the bundled two-agent cached rerun and captured its run-detail timeline. This is a public benchmark trace, not a new production run.
+  - hypothesis-evaluator-usage.webp — https://hypothesis-evaluator.vercel.app/; captured the shipped results interface with the bundled example scorecard, not a live model-backed result.
