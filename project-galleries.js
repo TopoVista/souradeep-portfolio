@@ -74,7 +74,7 @@
     }).observe(rail);
     reduce.addEventListener('change', preference);
     setInterval(() => {
-      if (!inside || paused || reduce.matches || document.documentElement.classList.contains('motion-paused') || pointer || interacting || document.hidden || gallery.contains(document.activeElement) || now() < Math.max(nextAt, resumeAt)) return;
+      if (!inside || gallery.dataset.previewActive || paused || reduce.matches || document.documentElement.classList.contains('motion-paused') || pointer || interacting || document.hidden || gallery.contains(document.activeElement) || now() < Math.max(nextAt, resumeAt)) return;
       count.setAttribute('aria-live', 'off');
       move(index + 1);
     }, 240);

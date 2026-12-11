@@ -8,6 +8,8 @@ A responsive engineering portfolio showcasing applied AI, backend systems, devel
 
 | Project | Engineering focus |
 | --- | --- |
+| [Hypothesis Evaluator](https://hypothesis-evaluator.vercel.app/) | Hypothesis scoring and evidence gaps, adapted from Agents4Science |
+| [Agent Trace Inspector](https://agent-trace-inspector.vercel.app/) | Benchmark comparisons and trace inspection, adapted from ARGUS |
 | [MetricTrace](https://github.com/TopoVista/Ask-Database-Analyst-Agent) | Reproducible database investigations, metric replay, versioned SQL, immutable data snapshots |
 | [Base64-Ops](https://github.com/TopoVista/Base64-Ops) | Revision-aware CI investigation, evidence grounding, controlled fixes |
 | [NanoPass](https://github.com/TopoVista/nano-pass-compiler) | Compiler passes, IR, CFG, SSA and LLVM workbench |
@@ -18,19 +20,7 @@ The [Agentic AI Design Patterns exhibit](https://souradeep-engineering-portfolio
 
 ## Competitive programming
 
-Profile screenshots supplied 8 December 2026:
-
-| Metric | Value |
-| --- | ---: |
-| LeetCode solved | 1,002 |
-| Easy / Medium / Hard | 307 / 494 / 201 |
-| Contest rating / percentile | 1,689 / top 15.14% |
-| Badges | 14 |
-| Active days / max streak | 310 / 173 |
-| Submissions in preceding year | 1,292 |
-| Codeforces rating / peak | 1,267 / 1,295 (Pupil) |
-
-[Official LeetCode profile and badges](https://leetcode.com/u/IHihugfgUY/) · [Official Codeforces history](https://codeforces.com/profile/ghshsour)
+The live coding section reads ratings and accepted counts from Codeforces and LeetCode, and draws a calendar from the public GitHub contribution data. It refreshes every minute while the tab is visible and shows the last time it heard from each source. The Vercel deployment serves a same-origin API; the Render mirror reads that same API. Neither host requires a visitor login. Results reflect the upstream sources’ publishing times.
 
 ## Experience
 

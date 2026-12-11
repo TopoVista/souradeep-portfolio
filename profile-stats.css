@@ -1,0 +1,16 @@
+.profile-live-controls{display:flex;align-items:center;gap:.8rem;flex-wrap:wrap;margin:-.7rem 0 2rem}
+.profile-live-controls button{background:transparent;color:inherit;border:1px solid currentColor;border-radius:5px;font:inherit;font-size:.83rem;padding:.45rem .7rem;cursor:pointer}
+.profile-live-controls button:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+.profile-live-controls button:disabled{opacity:.55;cursor:wait}
+.profile-live-controls p,.profile-evidence .profile-live-status{font-size:.78rem;margin:0}
+.profile-evidence .profile-live-status{margin:.8rem 0}
+.profile-contribution-chart{margin:.9rem 0;overflow:auto}
+.profile-contribution-chart svg{display:block;width:100%;min-width:440px;height:auto}
+.profile-contribution-chart text{font:10px system-ui;fill:currentColor}
+.profile-contribution-chart rect:hover{stroke:currentColor;stroke-width:.9}
+.profile-contribution-chart .activity-level-0{fill:#d1d5cf}
+.profile-contribution-chart .activity-level-1{fill:#a8d5b2}
+.profile-contribution-chart .activity-level-2{fill:#65b378}
+.profile-contribution-chart .activity-level-3{fill:#33854c}
+.profile-contribution-chart .activity-level-4{fill:#15592d}
+.profile-evidence .difficulty-track[hidden],.profile-evidence [data-calendar-summary][hidden]{display:none}
