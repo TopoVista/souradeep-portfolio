@@ -33,3 +33,5 @@
 - Agent Trace Inspector — https://agent-trace-inspector.vercel.app. Public app · bundled benchmark traces Three fresh screenshots and a silent interaction recording.
 - Agensi — https://www.agensi.io/creators/souradeep-ghosh. Public Agensi marketplace Three fresh screenshots.
 - Profile photo: https://github.com/TopoVista; locally stored copy of the public GitHub avatar.
+
+- MetricTrace dashboard capture: replaced the earlier Neon walkthrough frame with the corrected Dashboard Expert UI. The real local replay computed four results from the bundled synthetic Monday revenue fixture, executed on DuckDB and then plotted in the app. This is not a live Neon capture.
