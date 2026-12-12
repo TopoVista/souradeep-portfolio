@@ -6,6 +6,8 @@ A responsive engineering portfolio showcasing applied AI, backend systems, devel
 
 ## Featured work
 
+The six project case studies connect a concrete user problem to the shipped workflow, a source-linked architecture diagram, engineering tradeoffs, and actual app captures. Screenshot captions identify synthetic inputs, local verification, and benchmark data where relevant.
+
 | Project | Engineering focus |
 | --- | --- |
 | [Hypothesis Evaluator](https://hypothesis-evaluator.vercel.app/) | Hypothesis scoring and evidence gaps, adapted from Agents4Science |

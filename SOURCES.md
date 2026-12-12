@@ -35,3 +35,14 @@
 - Profile photo: https://github.com/TopoVista; locally stored copy of the public GitHub avatar.
 
 - MetricTrace dashboard capture: replaced the earlier Neon walkthrough frame with the corrected Dashboard Expert UI. The real local replay computed four results from the bundled synthetic Monday revenue fixture, executed on DuckDB and then plotted in the app. This is not a live Neon capture.
+
+## Project case-study captures · 12 December 2026
+
+The images under `assets/case-studies/` show actual interfaces from these runs. The earlier Selected Work screenshots and video still document their original runs listed above. Architecture sections link to the corresponding project source rather than to promotional screenshots.
+
+- Hypothesis Evaluator — public app. Submitted a question about rooftop solar and cooling schedules in schools. The new scorecard reported 50 retrieved candidate records and eight ranked variants. This is independent of the earlier example that returned no papers.
+- Agent Trace Inspector — public app. Opened a bundled cached rerun and expanded the audit panel; no private trace files were imported.
+- MetricTrace — local run of [current project source](https://github.com/TopoVista/Ask-Database-Analyst-Agent/tree/62f6bb941bf35d020e4532312f1fc8e98cbfcbb9). Seeded the synthetic Monday revenue fixture and verified that all four replay cells completed and the attribution reconciled.
+- Base64-Ops — public Safe Repair Playground. Captured the evidence view and exact candidate diff in the read-only sample workflow. No repository change or GitHub action was performed.
+- TrustLens — local run of [current project source](https://github.com/TopoVista/trustlens/tree/c24764720b9403156fa4b67b5f02b19208a453e8). The two sample launch documents are fictional; claim verification used the local deterministic fallback.
+- NanoPass — local production UI build and interpreter-only service from [current project source](https://github.com/TopoVista/nano-pass-compiler/tree/76907a95588c090bc1ca16b3e885078e8ddabb39). Compiled and ran the branching example (output and return value: 7); the differential check reported equivalent behavior across CoreIR and SSA at O0–O3.
