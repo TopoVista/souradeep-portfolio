@@ -6,7 +6,7 @@ A responsive engineering portfolio showcasing applied AI, backend systems, devel
 
 ## Featured work
 
-The six project case studies connect a concrete user problem to the shipped workflow, a clickable source-linked architecture diagram, a project-specific interactive walkthrough, engineering tradeoffs, and actual app captures. Screenshot captions identify synthetic inputs, local verification, and benchmark data where relevant.
+The six project case studies connect a concrete user problem to the shipped workflow, a clickable source-linked workflow map and a separate deployment-level system design diagram, a project-specific interactive walkthrough, engineering tradeoffs, and actual app captures. Screenshot captions identify synthetic inputs, local verification, and benchmark data where relevant.
 
 | Project | Engineering focus |
 | --- | --- |

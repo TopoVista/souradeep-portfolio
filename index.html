@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f4f3ed"><meta name="description" content="Souradeep Ghosh’s engineering portfolio, with interactive case studies on AI, infrastructure, compilers, and data systems."><meta property="og:title" content="Souradeep Ghosh / Engineering with intent"><meta property="og:description" content="Applied AI, software engineering and inspectable systems."><title>Souradeep Ghosh | Software & AI Engineering</title><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="studio.css"><link rel="stylesheet" href="edition6.css"><link rel="stylesheet" href="motion-exhibits.css?v=project-usage-1"><link rel="icon" href="mark.svg" type="image/svg+xml"><script defer src="main.js"></script><script defer src="studio.js"></script><script defer src="edition6.js"></script><script defer src="motion-exhibits.js"></script><link rel="stylesheet" href="project-galleries.css"><script defer src="project-galleries.js"></script><link rel="stylesheet" href="selected-work.css"><script defer src="selected-work.js"></script><link rel="stylesheet" href="profile-stats.css?v=live-1"><script defer src="profile-stats.js?v=live-1"></script><link rel="stylesheet" href="case-studies.css?v=1"><link rel="stylesheet" href="case-visual.css?v=1"><script defer src="case-visual-data.js?v=1"></script><script defer src="case-visual.js?v=1"></script></head>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f4f3ed"><meta name="description" content="Souradeep Ghosh’s engineering portfolio, with interactive case studies on AI, infrastructure, compilers, and data systems."><meta property="og:title" content="Souradeep Ghosh / Engineering with intent"><meta property="og:description" content="Applied AI, software engineering and inspectable systems."><title>Souradeep Ghosh | Software & AI Engineering</title><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="studio.css"><link rel="stylesheet" href="edition6.css"><link rel="stylesheet" href="motion-exhibits.css?v=project-usage-1"><link rel="icon" href="mark.svg" type="image/svg+xml"><script defer src="main.js"></script><script defer src="studio.js"></script><script defer src="edition6.js"></script><script defer src="motion-exhibits.js"></script><link rel="stylesheet" href="project-galleries.css"><script defer src="project-galleries.js"></script><link rel="stylesheet" href="selected-work.css"><script defer src="selected-work.js"></script><link rel="stylesheet" href="profile-stats.css?v=live-1"><script defer src="profile-stats.js?v=live-1"></script><link rel="stylesheet" href="case-studies.css?v=1"><link rel="stylesheet" href="case-visual.css?v=1"><script defer src="case-visual-data.js?v=1"></script><script defer src="case-visual.js?v=1"></script><link rel="stylesheet" href="system-design.css?v=1"></head>
 <body id="top"><div class="read-progress" aria-hidden="true"></div><a class="skip" href="#main">Skip to content</a>
 <header class="wrap mast"><a class="wordmark" href="#top"><span class="signature">SOURADEEP<span class="sig-dot">.</span></span></a><nav aria-label="Main"><a href="#work">Work</a><a href="#marketplace">Marketplace</a><a href="#experience">Experience</a><a href="#lab">Lab</a><a href="#contact">Contact</a><a class="nav-hire" href="Souradeep-Ghosh-Resume.pdf">Résumé <svg aria-hidden="true" viewBox="0 0 24 24" fill="none"><path d="M5 19 19 5M5 5h14v14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a></nav></header>
 <main id="main">
@@ -89,7 +89,7 @@
     <p class="case-headline">Explain which changes moved a business metric.</p>
     <div class="actions"><a class="btn" href="https://autonomous-decision-intelligence-en.vercel.app/replay">Open the app ↗</a><a class="quiet" href="https://github.com/TopoVista/Ask-Database-Analyst-Agent">View GitHub ↗</a></div>
   </header>
-  <nav class="case-jumps" aria-label="MetricTrace case study sections"><a href="#case-metrictrace-story">The story</a><a href="#case-metrictrace-architecture">Architecture</a><a href="#case-metrictrace-walkthrough" data-walkthrough-link hidden>Try the workflow</a><a href="#case-metrictrace-decisions">Decisions</a><a href="#case-metrictrace-screens">Screenshots</a><a href="#case-metrictrace-outcome">What it changes</a></nav>
+  <nav class="case-jumps" aria-label="MetricTrace case study sections"><a href="#case-metrictrace-story">The story</a><a href="#case-metrictrace-architecture">Workflow map</a><a href="#case-metrictrace-system-design">System design</a><a href="#case-metrictrace-walkthrough" data-walkthrough-link hidden>Try the workflow</a><a href="#case-metrictrace-decisions">Decisions</a><a href="#case-metrictrace-screens">Screenshots</a><a href="#case-metrictrace-outcome">What it changes</a></nav>
   <section class="case-unit" id="case-metrictrace-story" aria-labelledby="case-metrictrace-story-title">
     <p class="eyebrow">01 / THE STORY</p><h2 id="case-metrictrace-story-title">Monday revenue fell. The chart couldn’t explain why.</h2>
     <p class="case-text">In the demo, a report went from ₹24 lakh to ₹18 lakh. The source data was corrected and the calculation changed around the same time. Rerunning today’s query on today’s database confirms the new number, but cannot reproduce the old report or say how much each change contributed.</p><h3 class="case-intertitle">Rebuild the two reports and test what changed in between.</h3><p class="case-text">Start from exactly the same original inputs. Swap only the SQL definition and the result is ₹21 lakh. Swap only the data and the result is ₹22.2 lakh. Swap both and the result is ₹18 lakh. Relative to the original, the data change contributed −₹1.8 lakh, the definition change −₹3 lakh, and their interaction −₹1.2 lakh. All three sum to the ₹6 lakh drop. The screen also shows a symmetric allocation: splitting the interaction equally yields −₹2.4 lakh for data and −₹3.6 lakh for the definition.</p>
@@ -99,6 +99,21 @@
     <div data-case-diagram></div>
     <ol class="case-flow"><li><span class="case-flow-index">01</span><h3>Freeze inputs</h3><p>Capture a bounded PostgreSQL result as immutable Parquet with a content-hashed manifest; version SQL separately.</p></li><li><span class="case-flow-index">02</span><h3>Request a replay</h3><p>The Next.js UI calls FastAPI through its same-origin proxy. Metadata identifies the workspace and exact snapshot and SQL versions.</p></li><li><span class="case-flow-index">03</span><h3>Execute four cells</h3><p>A replay worker uses DuckDB and validates SQL with a read-only SQLGlot rule set before crossing the two data and SQL versions.</p></li><li><span class="case-flow-index">04</span><h3>Record the result</h3><p>Store cell values, attribution, and version IDs so the computation can be checked again. Snapshot objects can use configured S3-compatible storage.</p></li></ol>
     <a class="case-source" href="https://github.com/TopoVista/Ask-Database-Analyst-Agent/blob/main/docs/PRODUCT_SPEC.md">Read the architecture source ↗</a>
+  </section>
+
+  <section class="case-unit system-design-unit" id="case-metrictrace-system-design" aria-labelledby="case-metrictrace-system-title">
+    <p class="eyebrow">SYSTEM DESIGN / DEPLOYMENT VIEW</p>
+    <h2 id="case-metrictrace-system-title">Versioned data, durable replay, and attribution</h2>
+    <p class="case-text">The public web client and API are separate from persistent metadata and snapshot files. A replay combines frozen data and frozen SQL rather than reconstructing history from mutable tables.</p>
+    <figure class="system-figure">
+      <div class="system-figure-bar"><span>MetricTrace · architecture diagram</span><a href="assets/system-design/metrictrace.svg">Open full size <span aria-hidden="true">↗︎</span></a></div>
+      <p class="system-pan-hint">Swipe sideways to read the full diagram.</p>
+      <div class="system-figure-scroll" role="region" tabindex="0" aria-label="MetricTrace system design diagram, scroll horizontally if needed">
+        <img src="assets/system-design/metrictrace.svg" alt="MetricTrace deployment and data flow. A text summary follows." width="1200" height="590" loading="lazy" decoding="async">
+      </div>
+      <figcaption>Solid arrows show the main request or data path. Dashed arrows show optional or conditional paths.</figcaption>
+    </figure>
+    <details class="system-summary"><summary>Read the diagram in words</summary><dl><div><dt>Execution boundary</dt><dd>SQL is validated before DuckDB runs the cells. A failed or cancelled cell never becomes zero.</dd></div><div><dt>Storage split</dt><dd>Metadata and job state are separate from immutable Parquet data. Snapshot configuration can use local disk or compatible object storage.</dd></div><div><dt>What it can explain</dt><dd>The replay attributes the difference between specified versions; it does not infer why the underlying business changed.</dd></div></dl></details>
   </section>
   <section class="case-walkthrough" id="case-metrictrace-walkthrough" data-case-walkthrough aria-label="Interactive project walkthrough" hidden></section>
   <section class="case-unit" id="case-metrictrace-decisions" aria-labelledby="case-metrictrace-decisions-title">
@@ -132,7 +147,7 @@
     <p class="case-headline">Check whether a failed build still needs a fix.</p>
     <div class="actions"><a class="btn" href="https://base64-ops.vercel.app/demo">Open the app ↗</a><a class="quiet" href="https://github.com/TopoVista/Base64-Ops">View GitHub ↗</a></div>
   </header>
-  <nav class="case-jumps" aria-label="Base64-Ops case study sections"><a href="#case-base64-ops-story">The story</a><a href="#case-base64-ops-architecture">Architecture</a><a href="#case-base64-ops-walkthrough" data-walkthrough-link hidden>Try the workflow</a><a href="#case-base64-ops-decisions">Decisions</a><a href="#case-base64-ops-screens">Screenshots</a><a href="#case-base64-ops-outcome">What it changes</a></nav>
+  <nav class="case-jumps" aria-label="Base64-Ops case study sections"><a href="#case-base64-ops-story">The story</a><a href="#case-base64-ops-architecture">Workflow map</a><a href="#case-base64-ops-system-design">System design</a><a href="#case-base64-ops-walkthrough" data-walkthrough-link hidden>Try the workflow</a><a href="#case-base64-ops-decisions">Decisions</a><a href="#case-base64-ops-screens">Screenshots</a><a href="#case-base64-ops-outcome">What it changes</a></nav>
   <section class="case-unit" id="case-base64-ops-story" aria-labelledby="case-base64-ops-story-title">
     <p class="eyebrow">01 / THE STORY</p><h2 id="case-base64-ops-story-title">Yesterday’s log can describe a bug that’s already gone.</h2>
     <p class="case-text">In the demo a build fails because it searches for package.json in ./server after the application moved to ./client. A log can point to the mismatch, but it can’t tell you whether today’s branch still contains it. Acting on the old log alone risks opening a duplicate change.</p><h3 class="case-intertitle">Compare the failed revision with the current branch before drafting anything.</h3><p class="case-text">Base64-Ops collects bounded log and workflow evidence, then checks the working directory at both revisions. If the branch already points at ./client, it records that the historical failure has been fixed and proposes nothing. If the mismatch persists, the candidate is a specific workflow change for a maintainer to inspect and approve.</p>
@@ -142,6 +157,21 @@
     <div data-case-diagram></div>
     <ol class="case-flow"><li><span class="case-flow-index">01</span><h3>Collect evidence</h3><p>A Vite client reaches a FastAPI/LangGraph workflow. Typed integrations read logs, workflow files, and repository context.</p></li><li><span class="case-flow-index">02</span><h3>Compare revisions</h3><p>Read the failed commit and current HEAD separately; classify a persistent mismatch versus a historical one.</p></li><li><span class="case-flow-index">03</span><h3>Validate a candidate</h3><p>If a change is warranted, inspect an exact diff, run allowed checks in isolation, and apply a deterministic CI policy.</p></li><li><span class="case-flow-index">04</span><h3>Require review</h3><p>Bind human approval to the exact candidate and repo revision before an idempotent draft PR. Store workflow state and redacted evidence for review.</p></li></ol>
     <a class="case-source" href="https://github.com/TopoVista/Base64-Ops/blob/main/docs/SYSTEM_DESIGN.md">Read the architecture source ↗</a>
+  </section>
+
+  <section class="case-unit system-design-unit" id="case-base64-ops-system-design" aria-labelledby="case-base64-ops-system-title">
+    <p class="eyebrow">SYSTEM DESIGN / DEPLOYMENT VIEW</p>
+    <h2 id="case-base64-ops-system-title">Separate inspection, approval, and delivery</h2>
+    <p class="case-text">Build evidence is collected through a read path. Candidate validation and human review sit between diagnosis and any GitHub write.</p>
+    <figure class="system-figure">
+      <div class="system-figure-bar"><span>Base64-Ops · architecture diagram</span><a href="assets/system-design/base64-ops.svg">Open full size <span aria-hidden="true">↗︎</span></a></div>
+      <p class="system-pan-hint">Swipe sideways to read the full diagram.</p>
+      <div class="system-figure-scroll" role="region" tabindex="0" aria-label="Base64-Ops system design diagram, scroll horizontally if needed">
+        <img src="assets/system-design/base64-ops.svg" alt="Base64-Ops deployment and data flow. A text summary follows." width="1200" height="590" loading="lazy" decoding="async">
+      </div>
+      <figcaption>Solid arrows show the main request or data path. Dashed arrows show optional or conditional paths.</figcaption>
+    </figure>
+    <details class="system-summary"><summary>Read the diagram in words</summary><dl><div><dt>Read path</dt><dd>Compare the failed commit and current HEAD. If HEAD already contains the correction, there is no patch to approve.</dd></div><div><dt>Write boundary</dt><dd>Approval is tied to the exact revision and candidate. A validated draft does not imply full CI success.</dd></div><div><dt>Public example</dt><dd>The Safe Repair Playground uses a fixed fixture, never calls GitHub, and never writes a draft.</dd></div></dl></details>
   </section>
   <section class="case-walkthrough" id="case-base64-ops-walkthrough" data-case-walkthrough aria-label="Interactive project walkthrough" hidden></section>
   <section class="case-unit" id="case-base64-ops-decisions" aria-labelledby="case-base64-ops-decisions-title">
@@ -172,7 +202,7 @@ Candidate: change working-directory to ./client</code></pre><p id="ci-result" ar
     <p class="case-headline">See what a compiler does between source code and LLVM.</p>
     <div class="actions"><a class="btn" href="https://nano-pass-compiler.vercel.app/lab">Open the app ↗</a><a class="quiet" href="https://github.com/TopoVista/nano-pass-compiler">View GitHub ↗</a></div>
   </header>
-  <nav class="case-jumps" aria-label="NanoPass Compiler Lab case study sections"><a href="#case-nanopass-story">The story</a><a href="#case-nanopass-architecture">Architecture</a><a href="#case-nanopass-walkthrough" data-walkthrough-link hidden>Try the workflow</a><a href="#case-nanopass-decisions">Decisions</a><a href="#case-nanopass-screens">Screenshots</a><a href="#case-nanopass-outcome">What it changes</a></nav>
+  <nav class="case-jumps" aria-label="NanoPass Compiler Lab case study sections"><a href="#case-nanopass-story">The story</a><a href="#case-nanopass-architecture">Workflow map</a><a href="#case-nanopass-system-design">System design</a><a href="#case-nanopass-walkthrough" data-walkthrough-link hidden>Try the workflow</a><a href="#case-nanopass-decisions">Decisions</a><a href="#case-nanopass-screens">Screenshots</a><a href="#case-nanopass-outcome">What it changes</a></nav>
   <section class="case-unit" id="case-nanopass-story" aria-labelledby="case-nanopass-story-title">
     <p class="eyebrow">01 / THE STORY</p><h2 id="case-nanopass-story-title">A before-and-after demo skips the most useful part.</h2>
     <p class="case-text">You can read a small program and open its LLVM output, but it’s hard to tell which transformation changed a branch, introduced a temporary value, or removed duplicate work. Our team wanted a learner to follow those changes and an engineer to be able to check whether behavior survived them.</p><h3 class="case-intertitle">Let the workbench show the compiler’s own artifacts.</h3><p class="case-text">Start with a sample program, compile it, and open its syntax tree, control-flow graph, and SSA form. Follow a value across that sequence, then compare a pass remark against the code before and after it. The browser workbench can run a bounded interpreter and show the result; the small portfolio explorer is separate and intentionally illustrative.</p>
@@ -182,6 +212,21 @@ Candidate: change working-directory to ./client</code></pre><p id="ci-result" ar
     <div data-case-diagram></div>
     <ol class="case-flow"><li><span class="case-flow-index">01</span><h3>Parse and check</h3><p>The C++20 compiler tokenizes and parses a small C-like language, checks scopes and types, and builds a typed syntax tree.</p></li><li><span class="case-flow-index">02</span><h3>Lower to explicit stages</h3><p>Desugar to CoreIR and ANF, then form a control-flow graph of blocks and branches.</p></li><li><span class="case-flow-index">03</span><h3>Build and optimize SSA</h3><p>Analyze dominators and loops, place φ nodes at joins, and run passes with stage checks and applied or missed remarks.</p></li><li><span class="case-flow-index">04</span><h3>Inspect and verify</h3><p>A React/Vite workbench renders JSON artifacts from the compile service. The public workbench runs the bounded interpreter; LLVM tooling is also available locally.</p></li></ol>
     <a class="case-source" href="https://github.com/TopoVista/nano-pass-compiler/blob/main/docs/STATUS.md">Read the architecture source ↗</a>
+  </section>
+
+  <section class="case-unit system-design-unit" id="case-nanopass-system-design" aria-labelledby="case-nanopass-system-title">
+    <p class="eyebrow">SYSTEM DESIGN / DEPLOYMENT VIEW</p>
+    <h2 id="case-nanopass-system-title">Browser workbench and compiler service</h2>
+    <p class="case-text">The browser edits and presents artifacts. The compiler service generates those artifacts and exposes a bounded interpreter path, while optional local LLVM tooling stays separate.</p>
+    <figure class="system-figure">
+      <div class="system-figure-bar"><span>NanoPass Compiler Lab · architecture diagram</span><a href="assets/system-design/nanopass.svg">Open full size <span aria-hidden="true">↗︎</span></a></div>
+      <p class="system-pan-hint">Swipe sideways to read the full diagram.</p>
+      <div class="system-figure-scroll" role="region" tabindex="0" aria-label="NanoPass Compiler Lab system design diagram, scroll horizontally if needed">
+        <img src="assets/system-design/nanopass.svg" alt="NanoPass Compiler Lab deployment and data flow. A text summary follows." width="1200" height="590" loading="lazy" decoding="async">
+      </div>
+      <figcaption>Solid arrows show the main request or data path. Dashed arrows show optional or conditional paths.</figcaption>
+    </figure>
+    <details class="system-summary"><summary>Read the diagram in words</summary><dl><div><dt>Deployment split</dt><dd>The browser is a viewer and editor. Stage artifacts come from the actual compiler service.</dd></div><div><dt>Execution modes</dt><dd>The hosted Run path is interpreter-based. The LLVM/JIT path belongs to a supported local setup.</dd></div><div><dt>Verification</dt><dd>Stage invariants and differential checks catch transformations that change observed behavior; they are not a formal proof.</dd></div></dl></details>
   </section>
   <section class="case-walkthrough" id="case-nanopass-walkthrough" data-case-walkthrough aria-label="Interactive project walkthrough" hidden></section>
   <section class="case-unit" id="case-nanopass-decisions" aria-labelledby="case-nanopass-decisions-title">
@@ -210,7 +255,7 @@ Candidate: change working-directory to ./client</code></pre><p id="ci-result" ar
     <p class="case-headline">Review the sources before repeating a confident answer.</p>
     <div class="actions"><a class="btn" href="https://trustlens-alpha.vercel.app/">Open the app ↗</a><a class="quiet" href="https://github.com/TopoVista/trustlens">View GitHub ↗</a></div>
   </header>
-  <nav class="case-jumps" aria-label="TrustLens case study sections"><a href="#case-trustlens-story">The story</a><a href="#case-trustlens-architecture">Architecture</a><a href="#case-trustlens-walkthrough" data-walkthrough-link hidden>Try the workflow</a><a href="#case-trustlens-decisions">Decisions</a><a href="#case-trustlens-screens">Screenshots</a><a href="#case-trustlens-outcome">What it changes</a></nav>
+  <nav class="case-jumps" aria-label="TrustLens case study sections"><a href="#case-trustlens-story">The story</a><a href="#case-trustlens-architecture">Workflow map</a><a href="#case-trustlens-system-design">System design</a><a href="#case-trustlens-walkthrough" data-walkthrough-link hidden>Try the workflow</a><a href="#case-trustlens-decisions">Decisions</a><a href="#case-trustlens-screens">Screenshots</a><a href="#case-trustlens-outcome">What it changes</a></nav>
   <section class="case-unit" id="case-trustlens-story" aria-labelledby="case-trustlens-story-title">
     <p class="eyebrow">01 / THE STORY</p><h2 id="case-trustlens-story-title">Two documents give different answers, and both sound authoritative.</h2>
     <p class="case-text">Suppose a launch memo lists one date and a later decision record lists another. A fluent summary can collapse that disagreement into a single date. The reviewer needs to know which passage supports each claim, whether the documents refer to the same thing, and what still needs a human decision.</p><h3 class="case-intertitle">Answer the question and show the disagreement alongside it.</h3><p class="case-text">Add both documents to a workspace, record what each source represents, and ask what changed. TrustLens returns a synthesis alongside individual claims, supporting or conflicting passages, and unanswered questions. A reviewer can open the relevant paragraph or table range and decide which date belongs in the status update.</p>
@@ -220,6 +265,21 @@ Candidate: change working-directory to ./client</code></pre><p id="ci-result" ar
     <div data-case-diagram></div>
     <ol class="case-flow"><li><span class="case-flow-index">01</span><h3>Add sources</h3><p>The React/Vite workspace uses FastAPI for owner-scoped access; ingestion deduplicates by content hash and records paragraph or table-row boundaries.</p></li><li><span class="case-flow-index">02</span><h3>Retrieve passages</h3><p>Workspace-local keyword and vector retrieval finds candidate evidence. SQLite is available locally, with PostgreSQL when configured.</p></li><li><span class="case-flow-index">03</span><h3>Check the claims</h3><p>An intent-aware planner selects relevant specialists. Numeric and date checks are handled separately from text entailment; provider-backed models are optional where fallback is supported.</p></li><li><span class="case-flow-index">04</span><h3>Review the evidence</h3><p>Stream progress via server-sent events and show synthesis, claim-level evidence, conflicts, and gaps. The Knowledge Map keeps relationship provenance visible.</p></li></ol>
     <a class="case-source" href="https://github.com/TopoVista/trustlens/blob/main/docs/architecture.md">Read the architecture source ↗</a>
+  </section>
+
+  <section class="case-unit system-design-unit" id="case-trustlens-system-design" aria-labelledby="case-trustlens-system-title">
+    <p class="eyebrow">SYSTEM DESIGN / DEPLOYMENT VIEW</p>
+    <h2 id="case-trustlens-system-title">Owner-scoped retrieval and evidence review</h2>
+    <p class="case-text">The client talks to FastAPI within a user-owned workspace. Retrieval, structured output and persisted source records are separate from the optional external model integration.</p>
+    <figure class="system-figure">
+      <div class="system-figure-bar"><span>TrustLens · architecture diagram</span><a href="assets/system-design/trustlens.svg">Open full size <span aria-hidden="true">↗︎</span></a></div>
+      <p class="system-pan-hint">Swipe sideways to read the full diagram.</p>
+      <div class="system-figure-scroll" role="region" tabindex="0" aria-label="TrustLens system design diagram, scroll horizontally if needed">
+        <img src="assets/system-design/trustlens.svg" alt="TrustLens deployment and data flow. A text summary follows." width="1200" height="590" loading="lazy" decoding="async">
+      </div>
+      <figcaption>Solid arrows show the main request or data path. Dashed arrows show optional or conditional paths.</figcaption>
+    </figure>
+    <details class="system-summary"><summary>Read the diagram in words</summary><dl><div><dt>Access boundary</dt><dd>Workspace ownership is checked at the backend, not assumed from the workspace selected in the browser.</dd></div><div><dt>Evidence path</dt><dd>Ingestion preserves source locations; the output pairs claims with specific supporting or conflicting passages and unresolved items.</dd></div><div><dt>Provider boundary</dt><dd>Model-backed features depend on configuration. The local fallback and synthetic workspace used in the case study are labeled.</dd></div></dl></details>
   </section>
   <section class="case-walkthrough" id="case-trustlens-walkthrough" data-case-walkthrough aria-label="Interactive project walkthrough" hidden></section>
   <section class="case-unit" id="case-trustlens-decisions" aria-labelledby="case-trustlens-decisions-title">
@@ -249,7 +309,7 @@ Candidate: change working-directory to ./client</code></pre><p id="ci-result" ar
     <p class="case-headline">A second look at an idea before it becomes an experiment.</p>
     <div class="actions"><a class="btn" href="https://hypothesis-evaluator.vercel.app/">Open the app ↗</a><a class="quiet" href="https://github.com/TopoVista/hypothesis-evaluator">View GitHub ↗</a></div>
   </header>
-  <nav class="case-jumps" aria-label="Hypothesis Evaluator case study sections"><a href="#case-hypothesis-story">The story</a><a href="#case-hypothesis-architecture">Architecture</a><a href="#case-hypothesis-walkthrough" data-walkthrough-link hidden>Try the workflow</a><a href="#case-hypothesis-decisions">Decisions</a><a href="#case-hypothesis-screens">Screenshots</a><a href="#case-hypothesis-outcome">What it changes</a></nav>
+  <nav class="case-jumps" aria-label="Hypothesis Evaluator case study sections"><a href="#case-hypothesis-story">The story</a><a href="#case-hypothesis-architecture">Workflow map</a><a href="#case-hypothesis-system-design">System design</a><a href="#case-hypothesis-walkthrough" data-walkthrough-link hidden>Try the workflow</a><a href="#case-hypothesis-decisions">Decisions</a><a href="#case-hypothesis-screens">Screenshots</a><a href="#case-hypothesis-outcome">What it changes</a></nav>
   <section class="case-unit" id="case-hypothesis-story" aria-labelledby="case-hypothesis-story-title">
     <p class="eyebrow">01 / THE STORY</p><h2 id="case-hypothesis-story-title">A broad claim can hide three different research projects.</h2>
     <p class="case-text">“Rooftop solar improves grid resilience” is a reasonable starting point, but it leaves open whose grid, what kind of outage, and what counts as an improvement. Before collecting data or writing a proposal, a researcher needs to know which version can be tested and which assumptions depend on prior work. A single score wouldn’t tell them where to start.</p><h3 class="case-intertitle">Make the reasons for a recommendation visible.</h3><p class="case-text">The evaluator turns the idea into a structured hypothesis, looks for related work, and asks separate evaluators where the idea is novel, crowded, in tension with existing work, or difficult to test. It keeps the original alongside narrower variants. In the example, a researcher can compare a claim about a measurable outcome in a specified population with the broader claim and see what they’d gain or give up by narrowing it.</p>
@@ -259,6 +319,21 @@ Candidate: change working-directory to ./client</code></pre><p id="ci-result" ar
     <div data-case-diagram></div>
     <ol class="case-flow"><li><span class="case-flow-index">01</span><h3>Submit a claim</h3><p>Next.js gets the hypothesis and an optional year cutoff.</p></li><li><span class="case-flow-index">02</span><h3>Look for prior work</h3><p>FastAPI starts a Python LangGraph run; Semantic Scholar and OpenAlex provide candidate references.</p></li><li><span class="case-flow-index">03</span><h3>Evaluate dimensions</h3><p>Parallel specialist evaluations feed eleven score dimensions and preserve the individual rationales.</p></li><li><span class="case-flow-index">04</span><h3>Compare variants</h3><p>The pipeline generates and re-scores alternatives, flags non-dominated options, and proposes next steps.</p></li></ol>
     <a class="case-source" href="https://github.com/TopoVista/hypothesis-evaluator/blob/main/backend/pipeline.py">Read the architecture source ↗</a>
+  </section>
+
+  <section class="case-unit system-design-unit" id="case-hypothesis-system-design" aria-labelledby="case-hypothesis-system-title">
+    <p class="eyebrow">SYSTEM DESIGN / DEPLOYMENT VIEW</p>
+    <h2 id="case-hypothesis-system-title">Research pipeline and provider boundaries</h2>
+    <p class="case-text">The web app submits a hypothesis to the Python service. Researchers see the evidence and scoring output from that run, while external paper indexes and model services sit outside the application.</p>
+    <figure class="system-figure">
+      <div class="system-figure-bar"><span>Hypothesis Evaluator · architecture diagram</span><a href="assets/system-design/hypothesis.svg">Open full size <span aria-hidden="true">↗︎</span></a></div>
+      <p class="system-pan-hint">Swipe sideways to read the full diagram.</p>
+      <div class="system-figure-scroll" role="region" tabindex="0" aria-label="Hypothesis Evaluator system design diagram, scroll horizontally if needed">
+        <img src="assets/system-design/hypothesis.svg" alt="Hypothesis Evaluator deployment and data flow. A text summary follows." width="1200" height="590" loading="lazy" decoding="async">
+      </div>
+      <figcaption>Solid arrows show the main request or data path. Dashed arrows show optional or conditional paths.</figcaption>
+    </figure>
+    <details class="system-summary"><summary>Read the diagram in words</summary><dl><div><dt>Request path</dt><dd>Next.js sends the input to FastAPI. The run fans out to specialist checks before ranking alternatives.</dd></div><div><dt>Dependency boundary</dt><dd>Retrieval statuses distinguish an empty, partial, or failed search. Model calls depend on configuration.</dd></div><div><dt>Scope of results</dt><dd>The diagram shows run-time processing; a ranked variant is not proof of a scientific finding.</dd></div></dl></details>
   </section>
   <section class="case-walkthrough" id="case-hypothesis-walkthrough" data-case-walkthrough aria-label="Interactive project walkthrough" hidden></section>
   <section class="case-unit" id="case-hypothesis-decisions" aria-labelledby="case-hypothesis-decisions-title">
@@ -287,7 +362,7 @@ Candidate: change working-directory to ./client</code></pre><p id="ci-result" ar
     <p class="case-headline">Find the step that changed the cost or outcome of an agent run.</p>
     <div class="actions"><a class="btn" href="https://agent-trace-inspector.vercel.app/">Open the app ↗</a><a class="quiet" href="https://github.com/TopoVista/agent-trace-inspector">View GitHub ↗</a></div>
   </header>
-  <nav class="case-jumps" aria-label="Agent Trace Inspector case study sections"><a href="#case-agent-trace-story">The story</a><a href="#case-agent-trace-architecture">Architecture</a><a href="#case-agent-trace-walkthrough" data-walkthrough-link hidden>Try the workflow</a><a href="#case-agent-trace-decisions">Decisions</a><a href="#case-agent-trace-screens">Screenshots</a><a href="#case-agent-trace-outcome">What it changes</a></nav>
+  <nav class="case-jumps" aria-label="Agent Trace Inspector case study sections"><a href="#case-agent-trace-story">The story</a><a href="#case-agent-trace-architecture">Workflow map</a><a href="#case-agent-trace-system-design">System design</a><a href="#case-agent-trace-walkthrough" data-walkthrough-link hidden>Try the workflow</a><a href="#case-agent-trace-decisions">Decisions</a><a href="#case-agent-trace-screens">Screenshots</a><a href="#case-agent-trace-outcome">What it changes</a></nav>
   <section class="case-unit" id="case-agent-trace-story" aria-labelledby="case-agent-trace-story-title">
     <p class="eyebrow">01 / THE STORY</p><h2 id="case-agent-trace-story-title">The final answer hides the path to it.</h2>
     <p class="case-text">Two runs can have similar benchmark accuracy while spending very different amounts of time or tokens. A developer investigating the difference needs the execution steps, and a reviewer needs to know which conclusions follow from recorded evidence. A summary chart alone can’t do both.</p><h3 class="case-intertitle">Start with the comparison, then open the underlying event.</h3><p class="case-text">From the Compare view, choose a bundled run and look at accuracy against token use. Open a run and move through its execution timeline, then inspect the recorded events, per-run limits and result checks. This keeps a broad comparison and a specific diagnosis connected without suggesting the console can replay the agent itself.</p>
@@ -297,6 +372,21 @@ Candidate: change working-directory to ./client</code></pre><p id="ci-result" ar
     <div data-case-diagram></div>
     <ol class="case-flow"><li><span class="case-flow-index">01</span><h3>Load run data</h3><p>Open a bundled benchmark trace or import a compatible ARGUS JSON file.</p></li><li><span class="case-flow-index">02</span><h3>Validate locally</h3><p>The React application parses JSON in the browser and checks the run shape.</p></li><li><span class="case-flow-index">03</span><h3>Build a timeline</h3><p>Adapters map tasks, tool events, and token records into the timeline and detail panels.</p></li><li><span class="case-flow-index">04</span><h3>Review and compare</h3><p>Inspect event provenance, limits and result checks; use the bundled benchmark view for cross-run comparison.</p></li></ol>
     <a class="case-source" href="https://github.com/TopoVista/agent-trace-inspector/blob/main/apps/argus-trace/src/App.tsx">Read the architecture source ↗</a>
+  </section>
+
+  <section class="case-unit system-design-unit" id="case-agent-trace-system-design" aria-labelledby="case-agent-trace-system-title">
+    <p class="eyebrow">SYSTEM DESIGN / DEPLOYMENT VIEW</p>
+    <h2 id="case-agent-trace-system-title">Browser-only deployment</h2>
+    <p class="case-text">The deployed project is a static React application. Imported ARGUS JSON is read and inspected in the browser; it does not travel to an application server.</p>
+    <figure class="system-figure">
+      <div class="system-figure-bar"><span>Agent Trace Inspector · architecture diagram</span><a href="assets/system-design/agent-trace.svg">Open full size <span aria-hidden="true">↗︎</span></a></div>
+      <p class="system-pan-hint">Swipe sideways to read the full diagram.</p>
+      <div class="system-figure-scroll" role="region" tabindex="0" aria-label="Agent Trace Inspector system design diagram, scroll horizontally if needed">
+        <img src="assets/system-design/agent-trace.svg" alt="Agent Trace Inspector deployment and data flow. A text summary follows." width="1200" height="590" loading="lazy" decoding="async">
+      </div>
+      <figcaption>Solid arrows show the main request or data path. Dashed arrows show optional or conditional paths.</figcaption>
+    </figure>
+    <details class="system-summary"><summary>Read the diagram in words</summary><dl><div><dt>Data boundary</dt><dd>Imports stay in the current browser session; the public route has no trace upload backend.</dd></div><div><dt>Comparison scope</dt><dd>The dedicated benchmark view uses the bundled reports rather than assuming arbitrary imports are comparable.</dd></div><div><dt>Evidence limits</dt><dd>A missing event or token value stays unobserved. Scrubbing the timeline never re-executes an agent.</dd></div></dl></details>
   </section>
   <section class="case-walkthrough" id="case-agent-trace-walkthrough" data-case-walkthrough aria-label="Interactive project walkthrough" hidden></section>
   <section class="case-unit" id="case-agent-trace-decisions" aria-labelledby="case-agent-trace-decisions-title">
