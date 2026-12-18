@@ -2,7 +2,7 @@
   'use strict';
   const panel = document.querySelector('[data-agensi-stats]');
   if (!panel) return;
-  const count = document.querySelector('[data-agensi-count]');
+  const counts = document.querySelectorAll('[data-agensi-count]');
   const total = panel.querySelector('[data-agensi-total]');
   const list = panel.querySelector('[data-agensi-leaders]');
   const feedback = panel.querySelector('[data-agensi-status]');
@@ -18,7 +18,7 @@
       && typeof s.name === 'string' && s.name.length > 0 && s.name.length <= 200 && /^[a-z0-9-]+$/.test(s.slug));
   let latest, running = false, triedAt = 0;
   function render(data) {
-    count.textContent = format.format(data.count);
+    for (const count of counts) count.textContent = format.format(data.count);
     total.textContent = format.format(data.total);
     list.replaceChildren(...data.top.map(({ slug, name, uses }) => {
       const li = document.createElement('li');
