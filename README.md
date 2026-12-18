@@ -24,6 +24,10 @@ The [Agentic AI Design Patterns exhibit](https://souradeep-engineering-portfolio
 
 The live coding section reads ratings and accepted counts from Codeforces and LeetCode, and draws a calendar from the public GitHub contribution data. It refreshes every minute while the tab is visible and shows the last time it heard from each source. The Vercel deployment serves a same-origin API; the Render mirror reads that same API. Neither host requires a visitor login. Results reflect the upstream sources’ publishing times.
 
+## Agensi usage
+
+The marketplace panel checks the public Agensi creator page on load and once a minute while visible. It shows published listings, recorded uses/downloads and the five most-used listings. The Vercel API caches requests briefly, validates storefront totals against the cards and keeps the last verified figures during a short outage when available. The Render static mirror uses that same public API; no Agensi credentials are needed.
+
 ## Experience
 
 Two AI engineering internships spanning full-stack delivery, backend and API integration, retrieval-driven systems, agent orchestration, applied ML experimentation and evaluation. Descriptions omit internal products and proprietary workflows.

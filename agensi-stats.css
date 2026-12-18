@@ -1,0 +1,17 @@
+.agensi-usage{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);gap:clamp(1.25rem,4vw,3.5rem);margin:clamp(1.5rem,4vw,3rem) 0;padding:clamp(1.2rem,3.8vw,2.6rem);border:1px solid currentColor;border-radius:1rem}
+.agensi-usage h3{margin:0 0 1rem;font-size:clamp(1.15rem,2.3vw,1.55rem);letter-spacing:-.025em}
+.agensi-usage p{margin:0}
+.agensi-usage .agensi-total{display:block;font-size:clamp(2.7rem,7vw,5rem);font-weight:700;line-height:1.02;letter-spacing:-.065em;font-variant-numeric:tabular-nums}
+.agensi-kicker{display:block;margin-bottom:.7rem;font-size:.72rem;font-weight:700;letter-spacing:.13em;text-transform:uppercase}
+.agensi-usage .agensi-detail{margin-top:.55rem;font-size:.85rem;line-height:1.55}
+.agensi-leaders{margin:0;padding-inline-start:1.4em;font-size:.95rem}
+.agensi-leaders li{padding:.62rem 0;border-bottom:1px solid color-mix(in srgb,currentColor 28%,transparent)}
+.agensi-leaders li:last-child{border-bottom:0}
+.agensi-leaders li::marker{font-variant-numeric:tabular-nums}
+.agensi-leaders li a{color:inherit;text-decoration:underline;text-underline-offset:.22em;text-decoration-thickness:1px;overflow-wrap:anywhere}
+.agensi-leaders li span{display:inline-block;margin-inline-start:.7em;font-size:.80rem;white-space:nowrap;font-variant-numeric:tabular-nums}
+.agensi-usage .agensi-check{display:flex;align-items:baseline;flex-wrap:wrap;gap:.5rem .85rem;margin-top:1rem;font-size:.78rem}
+.agensi-check button{color:inherit;font:inherit;border:1px solid currentColor;padding:.3rem .55rem;border-radius:.36rem;background:transparent;text-decoration:none;cursor:pointer}
+.agensi-check button:disabled{opacity:.6;cursor:wait}
+.agensi-usage :focus-visible{outline:2px solid currentColor;outline-offset:3px}
+@media(max-width:620px){.agensi-usage{grid-template-columns:1fr}.agensi-usage h3{margin-bottom:.45rem}}
