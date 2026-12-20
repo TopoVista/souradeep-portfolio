@@ -46,3 +46,9 @@ The images under `assets/case-studies/` show actual interfaces from these runs. 
 - Base64-Ops — public Safe Repair Playground. Captured the evidence view and exact candidate diff in the read-only sample workflow. No repository change or GitHub action was performed.
 - TrustLens — local run of [current project source](https://github.com/TopoVista/trustlens/tree/c24764720b9403156fa4b67b5f02b19208a453e8). The two sample launch documents are fictional; claim verification used the local deterministic fallback.
 - NanoPass — local production UI build and interpreter-only service from [current project source](https://github.com/TopoVista/nano-pass-compiler/tree/76907a95588c090bc1ca16b3e885078e8ddabb39). Compiled and ran the branching example (output and return value: 7); the differential check reported equivalent behavior across CoreIR and SSA at O0–O3. A second capture shows the factorial source, compiler-generated SSA and the interpreter printing 120.
+
+
+## Certifications · 21 December 2026 (IST)
+
+- Titles, issuers and issue months follow the owner’s verified LinkedIn Licenses & Certifications entries. Each portfolio entry links directly to Udemy or to its public Credly credential.
+- The three Cisco Networking Academy CCNA curriculum badges are course credentials, not an exam-based CCNA certification. Udemy items are course-completion certificates.

@@ -5,3 +5,7 @@ Accessibility: semantic sections, direct native links, buttons with accessible n
 
 ## Selected Work
 The two latest projects open the collection, immediately below the introduction. Each card leads with genuine, captioned product captures. The gallery has three accessible slides and a silent screen recording that loads only on hover or explicit Play. The case study and public app are separate actions. Supporting notes explain how the author works instead of listing disconnected skills.
+
+
+## Certifications
+The credential ledger uses the portfolio’s paper canvas, existing heading vocabulary, muted green rules and compact issuer/date metadata rather than a logo grid. Keep direct links to issuer evidence, three topic groups, no scripted interactions, and a single column at small viewport widths. Distinguish coursework badges from exam certifications.
