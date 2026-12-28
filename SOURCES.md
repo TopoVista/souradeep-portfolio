@@ -52,3 +52,11 @@ The images under `assets/case-studies/` show actual interfaces from these runs. 
 
 - Titles, issuers and issue months follow the owner’s verified LinkedIn Licenses & Certifications entries. Each portfolio entry links directly to Udemy or to its public Credly credential.
 - The three Cisco Networking Academy CCNA curriculum badges are course credentials, not an exam-based CCNA certification. Udemy items are course-completion certificates.
+
+## Afterblock Stories · 28 December 2026 (IST)
+
+- Snapshot observed from authentic platform interfaces at about 19:55 IST. These are dated public-post figures, not live counters, unique viewers, organic-reach claims, or attribution claims.
+- YouTube channel: [@AfterblockShorts](https://www.youtube.com/@AfterblockShorts/shorts). Public Shorts content-list counts were 567 for Sunrise Shift (btYtR6o1EkE), 77 for Nine Hearts (lKCtX_hPixQ), and 2 for Floor Zero EP1 (LL8EQV5PgYU): **646 directly summed public Short views**. The YouTube Studio dashboard separately showed 645 views in the last 28 days, 7.4 watch hours, and 4 subscribers; it is a differently refreshed report and was not combined with the per-post total.
+- Instagram account: [@afterblockshorts](https://www.instagram.com/afterblockshorts/reels/). Public reel grid counts were 1,867 (DhPGDuvx2-k), 202 (DhPF50kx7Bm), and 11 (DhfqFkQxnw0): **2,080 directly summed post play/view counts**.
+- Across the six public posts, the portfolio shows **2,726 platform-reported views** (646 + 2,080), explicitly non-deduplicated.
+- Floor Zero is presented as agent-assisted creative production with Deep’s oversight and approval. Supplied production record: creative outline; 15 deterministic 2D scenes in Google Gemini Neon Canvas; Gemini Fola narration; local ASR-assisted scene alignment; 3,360 frames at 1080×1920 and 30fps over 112 seconds; FFmpeg mux and full-decode QA; published to YouTube and Instagram with disclosed AI-generated narration and original SFX. It is not represented as manual frame-by-frame animation, independent self-built AI infrastructure, autonomous creative production, or automated audience growth.
